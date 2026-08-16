@@ -1,0 +1,28 @@
+AUREA LEGAL — DOCUMENTACIÓN TÉCNICA
+
+INTRODUCCIÓN
+Aurea Legal es un sitio corporativo para una firma ficticia ubicada en Galerías, Bogotá. Comunica servicios jurídicos premium mediante una experiencia sobria, rápida y adaptable.
+
+OBJETIVOS
+Comunicar una identidad corporativa diferenciada, facilitar el descubrimiento de prácticas y profesionales, y generar contactos mediante un formulario validado.
+
+ARQUITECTURA Y TECNOLOGÍAS
+Proyecto estático con HTML5 (estructura), CSS3 (sistema visual) y JavaScript ES6+ (comportamiento). GSAP/ScrollTrigger, Google Fonts y Font Awesome se cargan desde CDN. No usa frameworks.
+
+ESTRUCTURA DE CARPETAS
+index.html: secciones y SEO. css/style.css: tokens y componentes. css/responsive.css: adaptación móvil. js/app.js: interacciones. assets/logos/favicon.svg: identidad SVG. robots.txt y sitemap.xml: SEO.
+
+HTML, CSS Y ACCESIBILIDAD
+El sitio emplea elementos semánticos, textos alternativos, etiquetas accesibles, un enlace para saltar al contenido, controles por teclado y acordeones con aria-expanded. CSS usa variables, grid, flexbox y puntos de quiebre de 800px y 440px.
+
+JAVASCRIPT Y ANIMACIONES
+app.js controla el menú móvil, navbar dinámica, tema, idioma, FAQ, carrusel, botón de retorno y formulario. GSAP anima el loader y el hero; ScrollTrigger revela secciones y activa contadores.
+
+EJECUCIÓN
+Abra la carpeta en Visual Studio Code, instale Live Server y ejecute index.html con “Open with Live Server”. Requiere conexión para fuentes, iconos, GSAP e imágenes de referencia.
+
+BUENAS PRÁCTICAS Y MEJORAS
+El proyecto separa contenido, presentación y comportamiento. Para producción se recomienda alojar recursos, conectar el formulario a un backend seguro, sustituir datos ficticios, crear páginas individuales y publicar una política de privacidad completa.
+
+CONCLUSIÓN
+Una base profesional, escalable y mantenible para un portafolio de desarrollo frontend.
